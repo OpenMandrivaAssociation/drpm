@@ -20,6 +20,7 @@ BuildRequires:	pkgconfig(liblzma)
 BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig(libzstd)
 BuildRequires:	cmake >= 2.8
+BuildRequires:	make
 BuildRequires:	pkgconfig(cmocka) >= 1.0
 %ifnarch %{armx} %{riscv}
 BuildRequires:	valgrind
